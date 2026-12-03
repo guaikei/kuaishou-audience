@@ -6,6 +6,11 @@ name: kuaishou-audience
 description: "快手受众数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手受众数据｜粉丝数据·受众字段·评论者属地·按需取回"
+display_name_en: "Kuaishou Audience"
+description_zh: "快手受众数据只读技能，给用户快手公开视频、评论与博主数据，输出结构化 JSON，不登录不发布。按关键词搜视频（点赞/播放/评论数、user.id、user.user_id、user.name），按主页链接或纯数字 user_id 取博主作品与 results.user 受众字段（fan 粉丝、like 点赞、follow 关注），按视频链接取评论文本及 author_id、author_name、author_area 等评论者属地字段。适用于找高赞爆款选题、监控竞品账号、筛选 KOL、分析评论舆情与属地分布；支持 --sort/--time/--duration 筛选，结果为 JSON。需配置 GUAIKEI_API_TOKEN；按量 Token 单次最多 10000 条，包月搜索≤30、作品≤50、评论≤60，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。仅公开数据，不获取私密内容，不自动更新。触发词：快手受众数据、快手粉丝数据、快手评论者属地、kuaishou audience、kwai fans。"
+description_en: "Read-only Kuaishou audience data skill: retrieve public videos, comments and creator data as structured JSON, no login or posting. Search videos by keyword with likes/views/comments and user ids; fetch creator posts and audience fields (fan, like, follow) by profile URL or numeric user_id; fetch comment text with author_id, author_name and author_area. Use it for viral topic research, competitor monitoring, KOL screening and comment sentiment or location analysis, with sort/time/duration filters. Requires GUAIKEI_API_TOKEN. Pay-as-you-go token allows up to 10000 items per call; monthly plan caps: search 30, posts 50, comments 60; exceeding returns PLAN_LIMIT (exit 1, do not retry with the same parameters). Public data only; no private content, no auto-refresh."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
